@@ -9,4 +9,7 @@ branches:
 - name: wip-all-flash-perf
   type: protected
   create_from: master
+- name: ceph-19.2.5
+  type: protected
+  create_from: master
 type: public
