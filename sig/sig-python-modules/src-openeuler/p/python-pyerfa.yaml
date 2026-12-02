@@ -1,0 +1,11 @@
+name: python-pyerfa
+description: Python bindings for ERFA (Essential Routines for Fundamental Astronomy)
+type: public
+upstream: https://github.com/liberfa/pyerfa
+branches:
+  - name: master
+    type: protected
+  - name: ---
+补充说明：astropy 8.x 构建依赖 extension-helpers、运行依赖 pyerfa，二者尚未在 openEuler 打包，故申请引入。spec 与源码包已备好并通过本地构建验证。
+    create_from: master
+    type: protected
