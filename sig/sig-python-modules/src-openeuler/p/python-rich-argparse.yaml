@@ -5,7 +5,3 @@ upstream: https://github.com/hamdanal/rich-argparse
 branches:
   - name: master
     type: protected
-  - name: ---
-补充说明：python-cmd2 4.4.4 起依赖 rich-argparse>=1.7.2，该包尚未在 openEuler 打包，故申请引入。spec 与源码包（1.8.0）已备好并通过本地构建验证。
-    create_from: master
-    type: protected
