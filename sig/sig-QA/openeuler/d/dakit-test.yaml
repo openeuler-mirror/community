@@ -1,0 +1,12 @@
+name: dakit-test
+description: data accelleration kit test code
+type: public
+branches:
+- name: master
+  type: protected
+- name: knet
+  type: protected
+  create_from: master
+- name: dpdk
+  type: protected
+  create_from: master
