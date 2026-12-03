@@ -8,3 +8,6 @@ branches:
 - name: openEuler-24.03-LTS-Next
   type: protected
   create_from: master
+- name: openEuler-24.03-LTS-SP5
+  type: protected
+  create_from: openEuler-24.03-LTS-Next
