@@ -1,0 +1,11 @@
+name: openplc-runtime
+description: OpenPLC Runtime is a headless industrial Programmable Logic Controller
+  (PLC) runtime that can run IEC 61131-3 programs on standard computing hardware.
+  It features a REST API server, real-time execution engine with deterministic scan
+  cycles, WebSocket debug interface, plugin system for hardware I/O drivers, and
+  multi-architecture support (x86_64, ARM64, ARM32).
+upstream: https://github.com/Autonomy-Logic/openplc-runtime
+branches:
+- name: master
+  type: protected
+type: public
