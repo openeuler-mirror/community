@@ -32,6 +32,7 @@
 - sprinkler - [https://atomgit.com/openeuler/sprinkler](https://atomgit.com/openeuler/sprinkler)
 - spdiag - [https://atomgit.com/openeuler/spdiag](https://atomgit.com/openeuler/spdiag)
 - ubfm - [https://atomgit.com/openeuler/ubfm](https://atomgit.com/openeuler/ubfm)
+- ubwatch - [https://atomgit.com/openeuler/ubwatch](https://atomgit.com/openeuler/ubwatch)
 
  ### 跨领域和面向外部的流程
  - 
