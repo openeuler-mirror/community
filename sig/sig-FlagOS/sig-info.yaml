@@ -14,4 +14,19 @@ maintainers:
   atomgit_id: shiptux1
   name: licheng
   organization: KUBUDS
-  email: shiptux@gmail.com 
+  email: shiptux@gmail.com
+repositories:
+- repo:
+  - src-openeuler-sig/FlagTree
+  - src-openeuler-sig/libtriton_jit
+  - src-openeuler-sig/FlagCX
+  - src-openeuler-sig/FlagGems
+  - src-openeuler-sig/FlagAttention
+  - src-openeuler-sig/FlagSparse
+  - src-openeuler-sig/FlagBLAS
+  - src-openeuler-sig/FlagDNN
+  - src-openeuler-sig/FlagFFT
+  - src-openeuler-sig/FlagTensor
+  - src-openeuler-sig/FlagAudio
+  - src-openeuler-sig/FlagQuantum
+  - src-openeuler-sig/FlagScale
