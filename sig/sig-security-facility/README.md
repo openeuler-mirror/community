@@ -76,6 +76,7 @@ sig-security_facility主要讨论在openEuler社区版本中已有或未来规�
    - openeuler/scf-security
    - openeuler/security-configuration-benchmark
    - openeuler/hypershell
+   - openeuler/AgentArmor
 
 
 ## 组织会议
