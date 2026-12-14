@@ -1,0 +1,7 @@
+name: gprobe
+description: gprobe 是一个让 eBPF 程序直接运行在 GPU kernel 内部的用户态 eBPF 运行时与通用扩展框架，可用于 GPU 可观测性、推理性能分析等场景。
+type: public
+upstream: https://github.com/Storage-and-OS-for-AI/gprobe
+branches:
+  - name: master
+    type: protected
