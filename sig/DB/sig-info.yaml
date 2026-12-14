@@ -30,6 +30,7 @@ repositories:
   - src-openeuler/mysql
   - src-openeuler/redis
   - src-openeuler/valkey
+  - src-openeuler/freetds
   committers:
   - gitee_id: wk333
     atomgit_id: wk333
@@ -68,9 +69,11 @@ repositories:
     organization: Huawei
     email: zhangxubo1@huawei.com
 - repo:
+  - src-openeuler/libpq
   - src-openeuler/postgresql
   - src-openeuler/postgresql-15
   - src-openeuler/postgresql-17
+  - src-openeuler/postgresql-19
   - src-openeuler/postgresql-odbc
   contributors:
   - gitee_id: desert-sailor
@@ -291,7 +294,6 @@ repositories:
   - src-openeuler/tez
   - src-openeuler/neo4j
   - src-openeuler/unixODBC
-  - src-openeuler/libpq
   - src-openeuler/livy
   - src-openeuler/barman
   - src-openeuler/bucardo
