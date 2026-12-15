@@ -1,0 +1,13 @@
+name: AgentCensor
+description: AgentCensor is an Agent observability and governance system that uses eBPF-based observation to enable real-time security interception and recoverable system state management.
+upstream: https://atomgit.com/openeuler/AgentCensor.git
+branches:
+- name: master
+  type: protected
+- name: openEuler-24.03-LTS-Next
+  type: protected
+  create_from: master
+- name: openEuler-24.03-LTS-SP5
+  type: protected
+  create_from: openEuler-24.03-LTS-Next
+type: public
