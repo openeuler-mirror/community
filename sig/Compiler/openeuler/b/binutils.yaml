@@ -1,0 +1,7 @@
+name: binutils
+description: The GNU Binutils are a collection of binary tools including ld, as, objdump, etc.
+upstream: https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
+branches:
+- name: master
+  type: protected
+type: public
