@@ -1,0 +1,7 @@
+name: kata-containers
+description: Kata containers是GitHub上的开源项目，其构建了一个轻量化的虚拟机并向kubernetes提供标准容器接口。它同时有着容器的高效部署和虚拟机的安全和隔离性。本次建仓主要用于维护跟鲲鹏机密计算以及昇腾NPU直通相关的代码，并结合openeuler的远程证明组件，提供端到端解决方案。
+type: public
+upstream: https://github.com/kata-containers/kata-containers
+branches:
+  - name: master
+    type: protected
