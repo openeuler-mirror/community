@@ -19,7 +19,8 @@
 王嘉伟[@DXwangg](https://atomgit.com/DXwangg)<br/>
 董晓峰[@dongxfeng](https://atomgit.com/dongxfeng)<br/>
 郭建军[@guojje](https://gitee.com/guojje)<br/>
-谢照昆[@xiezhaokun](https://atomgit.com/xiezhaokun)
+谢照昆[@xiezhaokun](https://atomgit.com/xiezhaokun)<br/>
+谢隽丰[@xiejf2020](https://atomgit.com/xiejf2020)
 
 </td></tr>
 <tr><td>
@@ -38,7 +39,8 @@
 王嘉伟[@DXwangg](https://atomgit.com/DXwangg)<br/>
 董晓峰[@dongxfeng](https://atomgit.com/dongxfeng)<br/>
 郭建军[@guojje](https://gitee.com/guojje)<br/>
-谢照昆[@xiezhaokun](https://atomgit.com/xiezhaokun)
+谢照昆[@xiezhaokun](https://atomgit.com/xiezhaokun)<br/>
+谢隽丰[@xiejf2020](https://atomgit.com/xiejf2020)
 
 </td></tr>
 <tr><td>
