@@ -173,6 +173,7 @@
 </td></tr>
 <tr><td>
 
+[openeuler/binutils](https://atomgit.com/openeuler/binutils)<br/>
 [src-openeuler/binutils](https://atomgit.com/src-openeuler/binutils)
 
 </td><td>
@@ -245,7 +246,7 @@
 
 </td><td>
 
-李云飞[@liyunfei33](https://atomgit.com/liyunfei33)
+李云飞[@liyunfei33](https://atomgit.com/liyunfei33)<br/>
 廖之语[@yu3125](https://atomgit.com/yu3125)
 
 </td></tr>

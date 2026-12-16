@@ -275,6 +275,14 @@ repositories:
   - openeuler/gcc-for-openEuler
   - src-openeuler/gcc-for-openEuler
 - repo:
+  - openeuler/binutils
+  repo_admin:
+  - gitee_id: eastb233
+    atomgit_id: eastb233
+    name: zhiheng Xie
+    organization: Huawei
+    email: xiezhiheng@huawei.com
+- repo:
   - src-openeuler/binutils
 - repo:
   - src-openeuler/gcc-13
@@ -316,11 +324,11 @@ repositories:
 - repo:
   - openeuler/llvm-project
   repo_admin:
-  - gitee_id: cf-zhao
-    atomgit_id: cf-zhao
-    name: chuanfeng Zhao
+  - gitee_id: eastb233
+    atomgit_id: eastb233
+    name: zhiheng Xie
     organization: Huawei
-    email: zhaochuanfeng@huawei.com
+    email: xiezhiheng@huawei.com
   committers:
   - gitee_id: liyunfei33
     atomgit_id: liyunfei33
