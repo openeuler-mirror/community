@@ -1,6 +1,5 @@
 name: plangate
 description: PlanGate 是一套确定性的计划门与补丁门（不调用模型），用于检查 AI 生成计划与补丁的完整性、路径/符号解析、依赖无环、围栏与受保护路径、危险调用等，输出 accept/veto/undecidable 及规则与原因。拟作为 openEuler sig-ANSE 的孵化项目，为 AET 提供门禁组件。
-PlanGate is a deterministic plan gate and patch gate (no model calls) for AI-assisted software engineering, incubated under openEuler sig-ANSE for AET.
 type: public
 upstream: https://github.com/bosprimigenious/PlanGate
 branches:
