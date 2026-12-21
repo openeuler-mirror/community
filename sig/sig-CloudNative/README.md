@@ -20,7 +20,7 @@ CloudNative SIG致力于为广大用户、开发者、爱好者提供便捷、�
 
 
 ### Maintainer列表
-- yangzhao_kl[@yangzhao_kl](https://gitee.com/yangzhao_kl) | email:yangzhao1@kylinos.cn
+- Jian Li[@jianli-97](https://atomgit.com/jianli-97) | email:lijian2@kylinos.cn
 - jimmieme[@jimmieme](https://atomgit.com/jimmieme) | email:hi@jimmie.me
 - weibaohui[@weibaohui](https://gitee.com/weibaohui) | email:weibaohui@yeah.net
 - duguhaotian[@duguhaotian](https://gitee.com/duguhaotian) | email:liuhao27@huawei.com
@@ -50,6 +50,7 @@ CloudNative SIG致力于为广大用户、开发者、爱好者提供便捷、�
 - biannm[@biannm](https://gitee.com/biannm) | email:bian_naimeng@hoperun.com
 - pixiake[@pixiake](https://gitee.com/pixiake) | email:guofeng@yunify.com
 - Xuepeng Xu[@xuxuepeng](https://gitee.com/xuxuepeng) | email:xuxuepeng1@huawei.com
+- yangzhao_kl[@yangzhao_kl](https://atomgit.com/yangzhao_kl) | email:yangzhao1@kylinos.cn
 
 ## 联系方式
 

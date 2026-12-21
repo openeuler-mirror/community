@@ -92,11 +92,6 @@ repositories:
     name: xiaofeng Dong
     organization: Tongtech
     email: dongxf@tongtech.com
-  - gitee_id: guojje
-    atomgit_id: ''
-    name: jianjun Guo
-    organization: BES
-    email: jianjun.guo@bessystem.com
   - gitee_id: xiezhaokun
     atomgit_id: xiezhaokun
     name: zhaokun Xie
@@ -135,11 +130,6 @@ repositories:
     name: xiaofeng Dong
     organization: Tongtech
     email: dongxf@tongtech.com
-  - gitee_id: guojje
-    atomgit_id: ''
-    name: jianjun Guo
-    organization: BES
-    email: jianjun.guo@bessystem.com
   - gitee_id: xiezhaokun
     atomgit_id: xiezhaokun
     name: zhaokun Xie
@@ -159,11 +149,6 @@ repositories:
     organization: Huawei
     email: zhaozhuangzhuang2@huawei.com
   committers:
-  - gitee_id: lllllijianrong
-    atomgit_id: ''
-    name: jianrong Li
-    organization: Huawei
-    email: lijianrong4@huawei.com
   - gitee_id: kuenking111_admin
     atomgit_id: kuenking111_admin
     name: kun Wang
@@ -263,11 +248,6 @@ repositories:
 - repo:
   - src-openeuler/gcc-7
   contributors:
-  - gitee_id: zhangwuji1995
-    atomgit_id: ''
-    name: wuji Zhang
-    organization: Huawei
-    email: zhangwuji1@huawei.com
   - gitee_id: huzife
     atomgit_id: huzife
     name: Zifeng Huang
@@ -408,8 +388,6 @@ repositories:
     name: yunfei Li
     organization: Huawei
     email: liyunfei33@huawei.com
-- repo:
-  - src-openeuler/llvm-libc
 
 #################################################
 # Rust repos
@@ -425,7 +403,6 @@ repositories:
   - src-openeuler/rust-bindgen
   - src-openeuler/rust-ripgrep
   - src-openeuler/rust2rpm
-  - src-openeuler/Xline
   committers:
   - gitee_id: wk333
     atomgit_id: wk333
@@ -503,11 +480,6 @@ repositories:
     name: YuanWei
     organization: Huawei
     email: yuanwei48@huawei.com
-  - gitee_id: melossss
-    atomgit_id: ''
-    name: ZhouPeng
-    organization: Nanjing University
-    email: 1026579097@qq.com
 
 #################################################
 # UNT repos
@@ -596,26 +568,6 @@ repositories:
     name: Jiameng Zhu
     organization: Huawei
     email: zhujiameng@huawei.com
-  - gitee_id: z-xu-dong-zhang
-    atomgit_id: ''
-    name: Xudong Zhang
-    organization: Huawei
-    email: zxudong.zhang@huawei.com
-- repo:
-  - openeuler/pin-gcc-client
-  - openeuler/pin-llvm-client
-  - openeuler/pin-server
-  - openeuler/pin-for-openEuler
-  - src-openeuler/pin-gcc-client
-  - src-openeuler/pin-llvm-client
-  - src-openeuler/pin-server
-  - src-openeuler/pin-for-openEuler
-  committers:
-  - gitee_id: wumingchuan
-    atomgit_id: wumingchuan
-    name: mingchuan Wu
-    organization: Huawei
-    email: wumingchuan1@huawei.com
 - repo:
   - openeuler/CPython
   - src-openeuler/CPython
@@ -653,10 +605,7 @@ repositories:
 - repo:
   - openeuler/BiSheng-Adoptium
   - openeuler/compiler-docs
-  - src-openeuler/WLLVM
-  - src-openeuler/jtreg
   - src-openeuler/icedtea-web
-  - openeuler/gcc-anti-sca
   - src-openeuler/ccache
   - src-openeuler/gn
 - repo:
@@ -691,11 +640,6 @@ repositories:
     name: Yang Yang
     organization: Huawei
     email: yangyang129@huawei.com
-  - gitee_id: dayinchang_admin
-    atomgit_id: ''
-    name: WenChang Wang
-    organization: Huawei
-    email: wangwenchang6@huawei.com
 
 #################################################
 # MIAC repos
