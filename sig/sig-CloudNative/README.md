@@ -42,6 +42,7 @@ CloudNative SIG致力于为广大用户、开发者、爱好者提供便捷、�
 - Bowei Zhang[@northgarden](https://gitee.com/northgarden)
 - Kelu Ye[@Yekelu](https://atomgit.com/Yekelu)
 - Yang.Li[@lyxlyforever](https://gitee.com/lyxlyforever)
+- Keqian Zhu[@kevinzhu1](https://atomgit.com/kevinzhu1)
 
 ### Honor Maintainer
 感谢以下原maintainer对sig CloudNative及openEuler社区的贡献：
