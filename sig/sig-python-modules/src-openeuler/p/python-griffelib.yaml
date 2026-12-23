@@ -1,0 +1,7 @@
+name: python-griffelib
+description: Signatures for entire Python programs. Extract the structure, the frame, the skeleton of your project (griffe, renamed to griffelib)
+type: public
+upstream: https://github.com/mkdocstrings/griffe
+branches:
+  - name: master
+    type: protected
