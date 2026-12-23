@@ -1,0 +1,7 @@
+name: python-uuid-utils
+description: Fast, drop-in replacement for Python's uuid module, powered by Rust.
+type: public
+upstream: https://github.com/aminalaee/uuid-utils
+branches:
+  - name: master
+    type: protected
