@@ -1,9 +1,11 @@
 name: umdk
-description: The Unified Memory Development Kit(UMDK) is a set of distributed communication
-  software stack with memory semantics as the core. It aims to design a new-generation
-  network architecture through software-hardware collaboration, subvert the traditional
-  communication form, and build a computing native network centered on memory semantic
-  interconnection.
+description: The Unified coMmunication Development Kit (UMDK) is a high-performance interconnect
+  communication library for UnifiedBus superPODs and clusters. It aims to build a computing-native
+  network centered on the UnifiedBus interconnect protocol and provide super-node communication
+  acceleration for AI training and inference. UMDK includes URMA (Unified Remote Memory Access), CAM
+  (SuperPOD communication acceleration library), URPC (Unified Remote Procedure Call), ULOCK
+  (Unified Lock), and USOCK (Unified Socket), improving communication performance for AI training and
+  inference, HPC, big data, databases, and typical middleware.
 upstream: https://gitee.com/openeuler/umdk
 branches:
 - name: master
