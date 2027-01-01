@@ -18,7 +18,6 @@
 窦义望[@douyiwang](https://atomgit.com/douyiwang)<br/>
 王嘉伟[@DXwangg](https://atomgit.com/DXwangg)<br/>
 董晓峰[@dongxfeng](https://atomgit.com/dongxfeng)<br/>
-郭建军[@guojje](https://gitee.com/guojje)<br/>
 谢照昆[@xiezhaokun](https://atomgit.com/xiezhaokun)<br/>
 谢隽丰[@xiejf2020](https://atomgit.com/xiejf2020)
 
@@ -38,7 +37,6 @@
 窦义望[@douyiwang](https://atomgit.com/douyiwang)<br/>
 王嘉伟[@DXwangg](https://atomgit.com/DXwangg)<br/>
 董晓峰[@dongxfeng](https://atomgit.com/dongxfeng)<br/>
-郭建军[@guojje](https://gitee.com/guojje)<br/>
 谢照昆[@xiezhaokun](https://atomgit.com/xiezhaokun)<br/>
 谢隽丰[@xiejf2020](https://atomgit.com/xiejf2020)
 
@@ -50,7 +48,6 @@
 </td><td>
 
 赵状状[@hzhaocode](https://atomgit.com/hzhaocode)<br/>
-李建荣[@lllllijianrong](https://gitee.com/lllllijianrong)<br/>
 王坤[@kuenking111_admin](https://atomgit.com/kuenking111_admin)
 
 </td></tr>
@@ -139,7 +136,6 @@
 
 </td><td>
 
-张无际[@zhangwuji1995](https://gitee.com/zhangwuji1995)<br/>
 黄梓锋[@huzife](https://atomgit.com/huzife)
 
 </td></tr>
@@ -359,7 +355,6 @@
 
 王佳鑫[@wangjx6](https://atomgit.com/wangjx6)<br/>
 袁伟[@yuanweixiaoxiao](https://atomgit.com/yuanweixiaoxiao)<br/>
-周彭[@melossss](https://gitee.com/melossss)
 
 </td></tr>
 </table>
@@ -435,7 +430,6 @@
 </td><td>
 
 朱佳梦[@JiamengZ](https://gitee.com/JiamengZ)<br/>
-章旭东[@z-xu-dong-zhang](https://gitee.com/z-xu-dong-zhang)
 
 </td></tr>
 <tr><td>
@@ -528,7 +522,6 @@ Qi Wang[@dedv_dwe](https://atomgit.com/dedv_dwe)
 </td><td>
 
 杨扬[@alex_young129_admin](https://atomgit.com/alex_young129_admin)<br/>
-王文昌[@dayinchang_admin](https://gitee.com/dayinchang_admin)
 
 </td></tr>
 </table>

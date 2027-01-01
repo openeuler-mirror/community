@@ -29,5 +29,11 @@ The file is used to record people who made contributions to sig-Compiler and had
 | yd_wang | | yadong Wang | | 2026-09-01 |
 | liuf9 | liuf9 | feiyang Liu | | 2026-09-01 |
 | tsczajkowski | | Tomasz Tsczajkowski | | 2026-09-01 |
+| dayinchang_admin | | wenchang wang | | 2026-12-22 |
+| lllllijianrong | | jianrong li | | 2026-12-22 |
+| zhangwuji1995 | | wuji zhang | | 2026-12-22 |
+| melossss | | peng zhou | | 2026-12-22 |
+| z-xu-dong-zhang | | xudong zhang | | 2026-12-22 |
+| guojje | | jianjun guo | | 2026-12-22 |
 
 Thanks for being with sig-Compiler all the way.
